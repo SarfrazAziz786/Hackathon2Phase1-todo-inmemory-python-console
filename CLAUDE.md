@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.10 or higher (as specified in constitution) + Python standard library only (as specified in constitution) (001-core-todo)
+- In-memory only using Python data structures (lists, dictionaries, objects) as per constitution (001-core-todo)
+
+## Recent Changes
+- 001-core-todo: Added Python 3.10 or higher (as specified in constitution) + Python standard library only (as specified in constitution)
